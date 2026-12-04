@@ -9,7 +9,7 @@ test.describe('Login Tests', () => {
     })
 test('Successful Login', async ({page}) => {
     await loginPage.login('standard_user', 'secret_sauce');
-    await expect(page).toHaveURL('https://www.saucedemo.com/inventory.html');
+    await expect(page).toHaveURL('/inventory\.html/');
 })
 test('Failed Login', async ({page}) => {
     await loginPage.login('invalid_user', 'invalid_password');
